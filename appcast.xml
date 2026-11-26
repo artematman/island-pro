@@ -4,6 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Island Pro</title>
         <item>
+            <title>4.0 (40063)</title>
+            <pubDate>Thu, 26 Nov 2026 17:53:59 GMT</pubDate>
+            <sparkle:version>40063</sparkle:version>
+            <sparkle:shortVersionString>4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description>В Диктовке история сразу видна. Кнопка «Настроить разрешения» открывает нужный доступ прямо в чёлке, без прокрутки списка разрешений. В Буфере кнопка «Дальше →» раскрывает длинную запись прямо в списке. В шапке снова только значок размера панели.</description>
+            <enclosure url="https://raw.githubusercontent.com/artematman/island-pro/main/Island-Pro-4.0-40063.dmg" sparkle:edSignature="pSk32f5/7BVuj5+0ovssq0/2ropOAHDkaPM6PVYkkZYbrtxFekhb/Ou0TZFMAv6nETaeE4+Tiy2I1qgksuaVBg==" length="25668261" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>4.0 (40061)</title>
             <pubDate>Thu, 26 Nov 2026 17:39:00 GMT</pubDate>
             <sparkle:version>40061</sparkle:version>
@@ -90,6 +100,6 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-ra
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: sDfxkiESCSQJN0cYt8Scuqi438aw51xnqbtRDnjjp1LDaYgpF6odHeQVadd0un3kwN27Wczrwo49pqhKca5ZAQ==
-length: 5758
+edSignature: mO9zmsW8wHlDCB/EsdokhARqhvDlBX3jHJv/Kn0FgUbfuMxgSV8tqeFuFjrHmYweLNxVVmUW6l+K66nEJndDDA==
+length: 6943
 -->
