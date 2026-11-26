@@ -4,6 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Island Pro</title>
         <item>
+            <title>4.0 (40061)</title>
+            <pubDate>Thu, 26 Nov 2026 17:39:00 GMT</pubDate>
+            <sparkle:version>40061</sparkle:version>
+            <sparkle:shortVersionString>4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description>Форма добавления открывается внутри чёлки. Клик по ссылке в Закрепе открывает её в браузере. Записи буфера можно перетаскивать. Кнопка раскрытия панели называется «Дальше →». В разделе «Почта на Mac» можно открыть управление ящиками. Выбор ящиков для дайджеста сохраняется. Диктовка в панели работает при удержании кнопки. Настройки открываются нажатием на значок клавиши рядом.</description>
+            <enclosure url="https://raw.githubusercontent.com/artematman/island-pro/main/Island-Pro-4.0-40061.dmg" sparkle:edSignature="LzwXOTY+MNhPv/K994/axQ/EcNfqRQ895GFVA8cL5WXe0gVwCBpLVW9q3v69h1BkCrNvEpPkw2aEEUOBX4lPCg==" length="24826563" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>4.0 (40057)</title>
             <pubDate>Thu, 26 Nov 2026 17:29:07 GMT</pubDate>
             <sparkle:version>40057</sparkle:version>
@@ -80,6 +90,6 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-ra
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: HNmVmrRDi+OT9MIAPBhVfSeHU+GHWLGleVcUhgBZlK3Sl0rz2ZWRjPVhHEooQ7GjHAfFEMUa4IHyW+Dw4xTCCQ==
-length: 4331
+edSignature: sDfxkiESCSQJN0cYt8Scuqi438aw51xnqbtRDnjjp1LDaYgpF6odHeQVadd0un3kwN27Wczrwo49pqhKca5ZAQ==
+length: 5758
 -->
