@@ -4,6 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Island Pro</title>
         <item>
+            <title>4.0 (40064)</title>
+            <pubDate>Thu, 26 Nov 2026 18:01:12 GMT</pubDate>
+            <sparkle:version>40064</sparkle:version>
+            <sparkle:shortVersionString>4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description>Чтобы начать диктовку, зажмите кнопку микрофона и говорите. Во время записи она подскажет, когда отпустить. Настройка клавиши подписана рядом.</description>
+            <enclosure url="https://raw.githubusercontent.com/artematman/island-pro/main/Island-Pro-4.0-40064.dmg" sparkle:edSignature="pvOFOZHs/Xg7mDQu5smFOk4whBYo7RH5KiVXPaMu3Cd1qHFMifqKi4guMYBVihcMuRbE8retnutVEFUKPvtXCA==" length="25649879" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>4.0 (40063)</title>
             <pubDate>Thu, 26 Nov 2026 17:53:59 GMT</pubDate>
             <sparkle:version>40063</sparkle:version>
@@ -100,6 +110,6 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-ra
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mO9zmsW8wHlDCB/EsdokhARqhvDlBX3jHJv/Kn0FgUbfuMxgSV8tqeFuFjrHmYweLNxVVmUW6l+K66nEJndDDA==
-length: 6943
+edSignature: 59n31oga5GkFEKGcJx8RZYdOeQ+x+Yx+25XwCzzb5KGKMIJw90ElkwZtO5mAe9D42r6E0pxysuswCxplCxpuDA==
+length: 7936
 -->
